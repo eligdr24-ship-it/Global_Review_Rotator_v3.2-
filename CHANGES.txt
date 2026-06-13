@@ -1,0 +1,8 @@
+v3.1 changes:
+- Added per-operator simple work dashboards under /worker/operator1-4.
+- Work dashboards are open without password for speed; analytics pages keep per-operator password protection.
+- Added operator-specific analytics access under /analytics/operator1-4.
+- Added shortcut from each work dashboard to its own analytics dashboard.
+- Removed untracked generic work dashboard behavior.
+- Admin still sees all operators and can open work or analytics pages.
+- Preserved multi-sheet Excel import, fair distribution, submitted link tracking, undo, export, and Render persistent disk support.
